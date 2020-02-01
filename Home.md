@@ -1,8 +1,8 @@
 Welcome to the ghost_sa wiki!
 
-实现原理
+[实现原理](https://github.com/white-shiro-bai/ghost_sa/wiki/%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
 
-数据结构
+[数据结构](https://github.com/white-shiro-bai/ghost_sa/wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
 
 [安装初始化](https://github.com/white-shiro-bai/ghost_sa/wiki/%E5%AE%89%E8%A3%85%E5%88%9D%E5%A7%8B%E5%8C%96)
 

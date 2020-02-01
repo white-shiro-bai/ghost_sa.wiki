@@ -8,7 +8,7 @@ Welcome to the ghost_sa wiki!
 
 [埋点接入](https://github.com/white-shiro-bai/ghost_sa/wiki/%E6%8E%A5%E5%85%A5%E5%9F%8B%E7%82%B9)
 
-短链解析
+[短链解析](https://github.com/white-shiro-bai/ghost_sa/wiki/%E7%9F%AD%E9%93%BE%E8%A7%A3%E6%9E%90)
 
 数据迁移
 

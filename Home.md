@@ -1,5 +1,15 @@
 Welcome to the ghost_sa wiki!
 
+感谢：
+
+感谢神策公司开源了他们的SDK，让用不起神策服务端的中小微企业也可以使用大数据带来的便利。
+
+ghost_sa（鬼策）的结构设计主要考虑方便技术资源不足的中小微企业使用，部署测试快速，并支持复杂数据字段上报（神策原版不支持），所以在长时间段，多字段扫描的场景，性能不如神策原版。需要完整的神策，请购买神策官方授权，他们的程序很给力。https://www.sensorsdata.cn/
+
+介绍：
+
+ghost_sa(鬼策)可以理解为不带前端界面的神策服务端。 主要用途是接收 神策SDK 上报的数据，和实现神策上的短链创建与解析功能。
+
 [实现原理](https://github.com/white-shiro-bai/ghost_sa/wiki/%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
 
 [数据结构](https://github.com/white-shiro-bai/ghost_sa/wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)

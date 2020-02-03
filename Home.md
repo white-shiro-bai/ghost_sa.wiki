@@ -10,6 +10,6 @@ Welcome to the ghost_sa wiki!
 
 [短链解析](https://github.com/white-shiro-bai/ghost_sa/wiki/%E7%9F%AD%E9%93%BE%E8%A7%A3%E6%9E%90)
 
-数据迁移
+[从神策迁移到鬼策](https://github.com/white-shiro-bai/ghost_sa/wiki/%E4%BB%8E%E7%A5%9E%E7%AD%96%E8%BF%81%E7%A7%BB%E5%88%B0%E9%AC%BC%E7%AD%96)
 
 运维

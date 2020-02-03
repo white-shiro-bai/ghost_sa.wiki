@@ -12,4 +12,4 @@ Welcome to the ghost_sa wiki!
 
 [从神策迁移到鬼策](https://github.com/white-shiro-bai/ghost_sa/wiki/%E4%BB%8E%E7%A5%9E%E7%AD%96%E8%BF%81%E7%A7%BB%E5%88%B0%E9%AC%BC%E7%AD%96)
 
-运维
+[运维](https://github.com/white-shiro-bai/ghost_sa/wiki/%E8%BF%90%E7%BB%B4)

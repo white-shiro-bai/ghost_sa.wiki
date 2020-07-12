@@ -23,3 +23,5 @@ ghost_sa(鬼策)可以理解为不带前端界面的神策服务端。 主要用
 [从神策迁移到鬼策](https://github.com/white-shiro-bai/ghost_sa/wiki/%E4%BB%8E%E7%A5%9E%E7%AD%96%E8%BF%81%E7%A7%BB%E5%88%B0%E9%AC%BC%E7%AD%96)
 
 [运维](https://github.com/white-shiro-bai/ghost_sa/wiki/%E8%BF%90%E7%BB%B4)
+
+[第三方广告监测及回调](https://github.com/white-shiro-bai/ghost_sa/wiki/%E7%AC%AC%E4%B8%89%E6%96%B9%E5%B9%BF%E5%91%8A%E7%9B%91%E6%B5%8B%E5%8F%8A%E5%9B%9E%E8%B0%83)

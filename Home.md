@@ -1,3 +1,10 @@
+<!--
+ * @Date: 2023-10-21 15:55:42
+ * @Author: unknowwhite@outlook.com
+ * @WeChat: Ben_Xiaobai
+ * @LastEditTime: 2023-10-21 17:51:46
+ * @FilePath: \ghost_sa_wiki\Home.md
+-->
 Welcome to the ghost_sa wiki!
 
 感谢：
@@ -17,6 +24,8 @@ ghost_sa(鬼策)可以理解为不带前端界面的神策服务端。 主要用
 [安装初始化](https://github.com/white-shiro-bai/ghost_sa/wiki/%E5%AE%89%E8%A3%85%E5%88%9D%E5%A7%8B%E5%8C%96)
 
 [埋点接入](https://github.com/white-shiro-bai/ghost_sa/wiki/%E6%8E%A5%E5%85%A5%E5%9F%8B%E7%82%B9)
+
+[IP获取原理和典型场景](https://github.com/white-shiro-bai/ghost_sa/wiki/IP获取原理和典型使用场景)
 
 [短链解析](https://github.com/white-shiro-bai/ghost_sa/wiki/%E7%9F%AD%E9%93%BE%E8%A7%A3%E6%9E%90)
 

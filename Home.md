@@ -2,7 +2,7 @@
  * @Date: 2023-10-21 15:55:42
  * @Author: unknowwhite@outlook.com
  * @WeChat: Ben_Xiaobai
- * @LastEditTime: 2023-10-21 17:51:46
+ * @LastEditTime: 2024-01-28 21:13:56
  * @FilePath: \ghost_sa_wiki\Home.md
 -->
 Welcome to the ghost_sa wiki!
@@ -20,6 +20,8 @@ ghost_sa(鬼策)可以理解为不带前端界面的神策服务端。 主要用
 [实现原理](https://github.com/white-shiro-bai/ghost_sa/wiki/%E5%AE%9E%E7%8E%B0%E5%8E%9F%E7%90%86)
 
 [数据模型](https://github.com/white-shiro-bai/ghost_sa/wiki/%E6%95%B0%E6%8D%AE%E6%A8%A1%E5%9E%8B)
+
+[批量上报去重原理](https://github.com/white-shiro-bai/ghost_sa/wiki/批量上报去重原理)
 
 [安装初始化](https://github.com/white-shiro-bai/ghost_sa/wiki/%E5%AE%89%E8%A3%85%E5%88%9D%E5%A7%8B%E5%8C%96)
 
